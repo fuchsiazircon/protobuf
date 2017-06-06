@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "c147e953_defa925f",
+        "filename": "BUILD.gn",
+        "patchSetId": 2
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2017-06-06T03:40:21Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d5836cf6_265ff4e7",
+      "range": {
+        "startLine": 37,
+        "startChar": 2,
+        "endLine": 37,
+        "endChar": 31
+      },
+      "revId": "ddf3a9957235c2920621440421c1891b7ab22495",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "13fea783_3f2438c8",
         "filename": "BUILD.gn",
         "patchSetId": 2
@@ -36,6 +60,30 @@
       "writtenOn": "2017-06-06T03:10:00Z",
       "side": 1,
       "message": "This can all be a single array:\n\ncflags +\u003d [\n  ...,\n  ...,\n]",
+      "range": {
+        "startLine": 43,
+        "startChar": 4,
+        "endLine": 47,
+        "endChar": 51
+      },
+      "revId": "ddf3a9957235c2920621440421c1891b7ab22495",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "cb341118_af89e6e4",
+        "filename": "BUILD.gn",
+        "patchSetId": 2
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2017-06-06T03:40:21Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "13fea783_3f2438c8",
       "range": {
         "startLine": 43,
         "startChar": 4,
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "b442ce81_fbed354b",
+        "filename": "BUILD.gn",
+        "patchSetId": 2
+      },
+      "lineNbr": 168,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2017-06-06T03:40:21Z",
+      "side": 1,
+      "message": "sorry, sloppy of me. done.",
+      "parentUuid": "3e3343f2_72ffc78d",
+      "range": {
+        "startLine": 168,
+        "startChar": 4,
+        "endLine": 168,
+        "endChar": 42
+      },
+      "revId": "ddf3a9957235c2920621440421c1891b7ab22495",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "aad06adf_1dfb93fc",
         "filename": "BUILD.gn",
         "patchSetId": 2
@@ -94,6 +166,30 @@
     },
     {
       "key": {
+        "uuid": "fa6492c7_2c05a1f4",
+        "filename": "BUILD.gn",
+        "patchSetId": 2
+      },
+      "lineNbr": 171,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2017-06-06T03:40:21Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "aad06adf_1dfb93fc",
+      "range": {
+        "startLine": 171,
+        "startChar": 4,
+        "endLine": 171,
+        "endChar": 35
+      },
+      "revId": "ddf3a9957235c2920621440421c1891b7ab22495",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "bac9b9cf_b323634e",
         "filename": "BUILD.gn",
         "patchSetId": 2
@@ -105,6 +201,30 @@
       "writtenOn": "2017-06-06T03:10:00Z",
       "side": 1,
       "message": "I think this should be in the packages manifest.",
+      "range": {
+        "startLine": 522,
+        "startChar": 0,
+        "endLine": 526,
+        "endChar": 1
+      },
+      "revId": "ddf3a9957235c2920621440421c1891b7ab22495",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4035fbc1_9a0ca4eb",
+        "filename": "BUILD.gn",
+        "patchSetId": 2
+      },
+      "lineNbr": 526,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2017-06-06T03:40:21Z",
+      "side": 1,
+      "message": "Sorry I\u0027m not sure what you are asking me to do. Can you spell it out for me please.",
+      "parentUuid": "bac9b9cf_b323634e",
       "range": {
         "startLine": 522,
         "startChar": 0,
