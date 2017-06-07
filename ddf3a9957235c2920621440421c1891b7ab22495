@@ -258,6 +258,30 @@
       "revId": "ddf3a9957235c2920621440421c1891b7ab22495",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "41361a42_378236fb",
+        "filename": "BUILD.gn",
+        "patchSetId": 2
+      },
+      "lineNbr": 526,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2017-06-07T03:59:00Z",
+      "side": 1,
+      "message": "I just deleted this. We won\u0027t need it because, as you told me last week, this will just get invoked implicitly from the compiled_action(). \n\nBut actually if you look at proto_library.gni we don\u0027t actually use a compiled_action() because what we want to do is invoke a python script, protoc_wrapper.py, that then invokes protoc. The logic that knows to use the host_toolchain to compile protoc is now on line 225 of proto_library.gni",
+      "parentUuid": "87ced95f_499d7a0e",
+      "range": {
+        "startLine": 522,
+        "startChar": 0,
+        "endLine": 526,
+        "endChar": 1
+      },
+      "revId": "ddf3a9957235c2920621440421c1891b7ab22495",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
     }
   ]
 }
