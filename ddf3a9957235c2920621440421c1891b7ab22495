@@ -234,6 +234,30 @@
       "revId": "ddf3a9957235c2920621440421c1891b7ab22495",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "87ced95f_499d7a0e",
+        "filename": "BUILD.gn",
+        "patchSetId": 2
+      },
+      "lineNbr": 526,
+      "author": {
+        "id": 5050
+      },
+      "writtenOn": "2017-06-07T03:33:09Z",
+      "side": 1,
+      "message": "What I meant is instead just adding \"//third_party/protobuf:protoc(//build/toolchain:host_x64)\" into packages/gn/protobuf rather than creating a special group here (that\u0027s what we usually do in other projects).",
+      "parentUuid": "4035fbc1_9a0ca4eb",
+      "range": {
+        "startLine": 522,
+        "startChar": 0,
+        "endLine": 526,
+        "endChar": 1
+      },
+      "revId": "ddf3a9957235c2920621440421c1891b7ab22495",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
     }
   ]
 }
