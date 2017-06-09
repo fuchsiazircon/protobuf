@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5515ec63_a513d50b",
+        "filename": "proto_library.gni",
+        "patchSetId": 10
+      },
+      "lineNbr": 103,
+      "author": {
+        "id": 5050
+      },
+      "writtenOn": "2017-06-09T21:16:34Z",
+      "side": 1,
+      "message": "We don\u0027t support Windows anywhere so I\u0027d prefer removing this.",
+      "range": {
+        "startLine": 99,
+        "startChar": 2,
+        "endLine": 103,
+        "endChar": 3
+      },
+      "revId": "a1b12c1b3b090c87bc04ab4a762ce0922b7222f2",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d72c3317_df595966",
+        "filename": "protoc_wrapper.py",
+        "patchSetId": 10
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 5050
+      },
+      "writtenOn": "2017-06-09T21:16:34Z",
+      "side": 1,
+      "message": "We follow Google Python Style Guide (https://google.github.io/styleguide/pyguide.html) for Python scripts in Fuchsia, i.e. using 4 spaces for indentation and snake_case for function names. I assume this file was copied from Chromium hence following their convention. If it\u0027s not too much work, it\u0027d be nice to convert it to our style (although not absolutely necessary).",
+      "revId": "a1b12c1b3b090c87bc04ab4a762ce0922b7222f2",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b95446a2_f91783df",
+        "filename": "src/google/protobuf/stubs/port.h",
+        "patchSetId": 10
+      },
+      "lineNbr": 263,
+      "author": {
+        "id": 5050
+      },
+      "writtenOn": "2017-06-09T21:16:34Z",
+      "side": 1,
+      "message": "It\u0027d be nice to upstream this as well (eventually).",
+      "range": {
+        "startLine": 258,
+        "startChar": 0,
+        "endLine": 263,
+        "endChar": 6
+      },
+      "revId": "a1b12c1b3b090c87bc04ab4a762ce0922b7222f2",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
