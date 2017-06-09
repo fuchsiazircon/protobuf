@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "2a75e79b_86a16754",
+        "filename": "proto_library.gni",
+        "patchSetId": 10
+      },
+      "lineNbr": 103,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2017-06-09T22:30:38Z",
+      "side": 1,
+      "message": "Done. And another one below.",
+      "parentUuid": "5515ec63_a513d50b",
+      "range": {
+        "startLine": 99,
+        "startChar": 2,
+        "endLine": 103,
+        "endChar": 3
+      },
+      "revId": "a1b12c1b3b090c87bc04ab4a762ce0922b7222f2",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "d72c3317_df595966",
         "filename": "protoc_wrapper.py",
         "patchSetId": 10
@@ -42,6 +66,24 @@
     },
     {
       "key": {
+        "uuid": "f9301019_4621526d",
+        "filename": "protoc_wrapper.py",
+        "patchSetId": 10
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2017-06-09T22:30:38Z",
+      "side": 1,
+      "message": "hmm. In my opinion whether or not we do this depends on what we consider the repository of record to be for this file. I really copied this file pretty much whole-cloth from the Chromium repo and I would expect that if we ever upgrade to a newer version of protobufs I would copy the new version again from the Chromium repo. In this case it doesn\u0027t make sense to me to change the formatting.\n\nPerhaps I should change the copyright notice back to\n\n# Copyright 2012 Google Inc.  All Rights Reserved.\n\nwdyt?",
+      "parentUuid": "d72c3317_df595966",
+      "revId": "a1b12c1b3b090c87bc04ab4a762ce0922b7222f2",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "b95446a2_f91783df",
         "filename": "src/google/protobuf/stubs/port.h",
         "patchSetId": 10
@@ -53,6 +95,30 @@
       "writtenOn": "2017-06-09T21:16:34Z",
       "side": 1,
       "message": "It\u0027d be nice to upstream this as well (eventually).",
+      "range": {
+        "startLine": 258,
+        "startChar": 0,
+        "endLine": 263,
+        "endChar": 6
+      },
+      "revId": "a1b12c1b3b090c87bc04ab4a762ce0922b7222f2",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f338c6b5_28c08cc8",
+        "filename": "src/google/protobuf/stubs/port.h",
+        "patchSetId": 10
+      },
+      "lineNbr": 263,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2017-06-09T22:30:38Z",
+      "side": 1,
+      "message": "OK. Created https://fuchsia.atlassian.net/browse/CB-42\nto track this.",
+      "parentUuid": "b95446a2_f91783df",
       "range": {
         "startLine": 258,
         "startChar": 0,
