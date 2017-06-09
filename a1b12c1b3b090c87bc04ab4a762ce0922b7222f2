@@ -84,6 +84,24 @@
     },
     {
       "key": {
+        "uuid": "a8d96aa6_edecc8ed",
+        "filename": "protoc_wrapper.py",
+        "patchSetId": 10
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 5050
+      },
+      "writtenOn": "2017-06-09T23:17:42Z",
+      "side": 1,
+      "message": "Yep, that would fine with me (in fact it\u0027s what I did in infra script as well).",
+      "parentUuid": "f9301019_4621526d",
+      "revId": "a1b12c1b3b090c87bc04ab4a762ce0922b7222f2",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "b95446a2_f91783df",
         "filename": "src/google/protobuf/stubs/port.h",
         "patchSetId": 10
