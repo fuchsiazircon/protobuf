@@ -15,8 +15,7 @@ project(protobuf)
 
 add_compile_options(-Wno-sign-compare
                     -Wno-ignored-qualifiers
-                    -Wno-unused-function
-                    -Wno-enum-compare-switch)
+                    -Wno-unused-function)
 
 if(protobuf_VERBOSE)
   message(STATUS "Protocol Buffers Configuring...")
