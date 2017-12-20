@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "47b43c28_401f4680",
+        "filename": "proto_library.gni",
+        "patchSetId": 1
+      },
+      "lineNbr": 184,
+      "author": {
+        "id": 5235
+      },
+      "writtenOn": "2017-12-20T01:47:08Z",
+      "side": 1,
+      "message": "Needs a trailing slash after go-proto-gen?",
+      "revId": "09c9d073613d873ed587131793ca5485367a64d5",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "533c186c_a53afb17",
+        "filename": "proto_library.gni",
+        "patchSetId": 1
+      },
+      "lineNbr": 229,
+      "author": {
+        "id": 5235
+      },
+      "writtenOn": "2017-12-20T01:47:08Z",
+      "side": 1,
+      "message": "Needs + \"/protoc-gen-go\".",
+      "revId": "09c9d073613d873ed587131793ca5485367a64d5",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "37fa1555_93309421",
+        "filename": "proto_library.gni",
+        "patchSetId": 1
+      },
+      "lineNbr": 305,
+      "author": {
+        "id": 5235
+      },
+      "writtenOn": "2017-12-20T01:47:08Z",
+      "side": 1,
+      "message": "Why still depend on protoc_label if you don\u0027t use it?\nI think it would more consistent if the block above just changed protoc_label to match its protoc_path setting and there\u0027s no protoc_gen_go_label at all.",
+      "revId": "09c9d073613d873ed587131793ca5485367a64d5",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
