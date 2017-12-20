@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "d4eb167f_ecec0d0d",
+        "filename": "proto_library.gni",
+        "patchSetId": 1
+      },
+      "lineNbr": 184,
+      "author": {
+        "id": 7020
+      },
+      "writtenOn": "2017-12-20T19:57:27Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "47b43c28_401f4680",
+      "revId": "09c9d073613d873ed587131793ca5485367a64d5",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "533c186c_a53afb17",
         "filename": "proto_library.gni",
         "patchSetId": 1
@@ -36,6 +54,24 @@
     },
     {
       "key": {
+        "uuid": "72e4c597_6d013453",
+        "filename": "proto_library.gni",
+        "patchSetId": 1
+      },
+      "lineNbr": 229,
+      "author": {
+        "id": 7020
+      },
+      "writtenOn": "2017-12-20T19:57:27Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "533c186c_a53afb17",
+      "revId": "09c9d073613d873ed587131793ca5485367a64d5",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "37fa1555_93309421",
         "filename": "proto_library.gni",
         "patchSetId": 1
@@ -50,6 +86,24 @@
       "revId": "09c9d073613d873ed587131793ca5485367a64d5",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "60b2483a_d1068e42",
+        "filename": "proto_library.gni",
+        "patchSetId": 1
+      },
+      "lineNbr": 305,
+      "author": {
+        "id": 7020
+      },
+      "writtenOn": "2017-12-20T19:57:27Z",
+      "side": 1,
+      "message": "This turned out to be a mistake. I actually needed protoc_gen_go_label.\n\nprotoc_label is needed either way. The way this works is that protoc_label builds the protobuf parser and generator (protoc). protoc_gen_go_label builds a plugin used by protoc. See the change to args above in the latest patchset.",
+      "parentUuid": "37fa1555_93309421",
+      "revId": "09c9d073613d873ed587131793ca5485367a64d5",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
     }
   ]
 }
