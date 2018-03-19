@@ -164,7 +164,7 @@ protobuf_lite_sources = [
   "src/google/protobuf/wire_format_lite_inl.h",
 ]
 
-static_library("protobuf_lite") {
+shared_library("protobuf_lite") {
   sources = protobuf_lite_sources
   configs += [
     ":protobuf_warnings",
@@ -172,7 +172,7 @@ static_library("protobuf_lite") {
   public_configs = [
     ":protobuf_config",
   ]
-  cflags = []
+  configs -= [ "//build/config:symbol_visibility_hidden" ]
 }
 
 # This is the full, heavy protobuf lib that's needed for c++ .protos that don't
