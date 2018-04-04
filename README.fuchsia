@@ -1,1 +1,7 @@
-Upstream Git: https://github.com/google/protobuf
+Name: Protocol Buffers
+URL: https://developers.google.com/protocol-buffers/
+Upstream git: https://github.com/google/protobuf
+Description:
+
+Protocol Buffers (a.k.a., protobuf) are Google's language-neutral,
+platform-neutral, extensible mechanism for serializing structured data.
