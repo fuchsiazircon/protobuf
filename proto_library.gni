@@ -345,8 +345,13 @@ template("proto_library") {
                              "testonly",
                              "visibility",
                            ])
-
-    sources = get_target_outputs(":$action_name")
+    sources = []
+    foreach(source, get_target_outputs(":$action_name")) {
+      extension = get_path_info(source, "extension")
+      if (extension == "h" || extension == "cc" ) {
+        sources += [ source ]
+      }
+    }
 
     if (defined(invoker.extra_configs)) {
       configs += invoker.extra_configs
