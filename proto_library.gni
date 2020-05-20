@@ -123,9 +123,8 @@ template("proto_library") {
     # also Windows executables have .exe at the end.
 
     plugin_host_label = invoker.generator_plugin_label + "($host_toolchain)"
-    plugin_path =
-        get_label_info(plugin_host_label, "root_out_dir") + "/" +
-        get_label_info(plugin_host_label, "name")
+    plugin_path = get_label_info(plugin_host_label, "root_out_dir") + "/" +
+                  get_label_info(plugin_host_label, "name")
     generate_with_plugin = true
   } else if (defined(invoker.generator_plugin_script)) {
     plugin_path = invoker.generator_plugin_script
@@ -149,6 +148,7 @@ template("proto_library") {
     proto_in_dir = invoker.proto_in_dir
   } else {
     proto_in_dir = get_path_info(proto_sources[0], "dir")
+
     # Sanity check, |proto_in_dir| should be defined to allow sub-directories.
     foreach(proto_source, proto_sources) {
       assert(get_path_info(proto_source, "dir") == proto_in_dir,
@@ -228,8 +228,9 @@ template("proto_library") {
     protoc_path = get_label_info(protoc_label, "root_out_dir") + "/protoc"
 
     if (generate_go) {
-      protoc_gen_go_label = "//third_party/golibs/github.com/golang/protobuf/protoc-gen-go($host_toolchain)"
-      protoc_gen_go_path = get_label_info(protoc_gen_go_label, "root_out_dir") + "/protoc-gen-go"
+      protoc_gen_go_label = "//third_party/golibs:github.com/golang/protobuf/protoc-gen-go($host_toolchain)"
+      protoc_gen_go_path =
+          get_label_info(protoc_gen_go_label, "root_out_dir") + "/protoc-gen-go"
     }
 
     args += [
@@ -299,12 +300,8 @@ template("proto_library") {
     }
 
     # System protoc is not used so it's necessary to build one.
-    inputs = [
-      protoc_path,
-    ]
-    deps = [
-      protoc_label,
-    ]
+    inputs = [ protoc_path ]
+    deps = [ protoc_label ]
 
     if (generate_go) {
       deps += [ protoc_gen_go_label ]
@@ -333,8 +330,6 @@ template("proto_library") {
   if (defined(invoker.component_build_force_source_set) &&
       invoker.component_build_force_source_set && is_component_build) {
     link_target_type = "source_set"
-  } else {
-
   }
 
   # Build generated protobuf stubs as static libary.
@@ -348,7 +343,7 @@ template("proto_library") {
     sources = []
     foreach(source, get_target_outputs(":$action_name")) {
       extension = get_path_info(source, "extension")
-      if (extension == "h" || extension == "cc" ) {
+      if (extension == "h" || extension == "cc") {
         sources += [ source ]
       }
     }
@@ -357,7 +352,7 @@ template("proto_library") {
       configs += invoker.extra_configs
     }
 
-    configs += ["//third_party/protobuf:protobuf_warnings"]
+    configs += [ "//third_party/protobuf:protobuf_warnings" ]
     public_configs = [ "//third_party/protobuf:using_proto" ]
 
     if (generate_cc || generate_with_plugin) {
@@ -367,21 +362,14 @@ template("proto_library") {
       if (generate_cc) {
         if (defined(invoker.use_protobuf_full) &&
             invoker.use_protobuf_full == true) {
-          public_deps = [
-            "//third_party/protobuf:protobuf_full",
-          ]
+          public_deps = [ "//third_party/protobuf:protobuf_full" ]
         } else {
-          public_deps = [
-            "//third_party/protobuf:protobuf_lite",
-          ]
+          public_deps = [ "//third_party/protobuf:protobuf_lite" ]
         }
-
       }
     }
 
-    deps = [
-      ":$action_name",
-    ]
+    deps = [ ":$action_name" ]
 
     # This will link any libraries in the deps (the use of invoker.deps in the
     # action won't link it).
