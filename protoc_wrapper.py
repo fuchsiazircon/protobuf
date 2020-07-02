@@ -76,6 +76,8 @@ def main(argv):
                       help="Output directory for standard C++ generator.")
   parser.add_argument("--py-out-dir",
                       help="Output directory for standard Python generator.")
+  parser.add_argument("--go-out-dir",
+                      help="Output directory for standard Go generator.")
   parser.add_argument("--plugin-out-dir",
                       help="Output directory for custom generator plugin.")
 
@@ -85,6 +87,8 @@ def main(argv):
                       help="Custom generator plugin options.")
   parser.add_argument("--cc-options",
                       help="Standard C++ generator options.")
+  parser.add_argument("--go-plugin",
+                      help="Relative path to standard Go generator.")
   parser.add_argument("--include",
                       help="Name of include to insert into generated headers.")
   parser.add_argument("--import-dir", action="append", default=[],
@@ -104,6 +108,12 @@ def main(argv):
 
   if options.py_out_dir:
     protoc_cmd += ["--python_out", options.py_out_dir]
+
+  if options.go_out_dir:
+    protoc_cmd += [
+      "--plugin", "protoc-gen-go=" + os.path.relpath(options.go_plugin),
+      "--go_out", options.go_out_dir, "--go_opt=paths=source_relative",
+    ]
 
   if options.cc_out_dir:
     cc_out_dir = options.cc_out_dir
