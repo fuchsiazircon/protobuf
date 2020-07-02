@@ -271,10 +271,12 @@ template("proto_library") {
 
     if (generate_go) {
       args += [
+        "--plugin",
+        rebase_path(protoc_gen_go_path, root_build_dir),
         "--plugin-out-dir",
         rel_go_out_dir,
-        "--plugin",
-        "./" + rebase_path(protoc_gen_go_path, root_build_dir),
+        "--plugin-options",
+        "paths=source_relative",
       ]
     }
 
