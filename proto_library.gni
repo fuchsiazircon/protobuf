@@ -344,6 +344,7 @@ template("proto_library") {
     forward_variables_from(invoker,
                            [
                              "defines",
+                             "deps",
                              "testonly",
                              "visibility",
                            ])
@@ -361,6 +362,7 @@ template("proto_library") {
 
     configs += [ "//third_party/protobuf:protobuf_warnings" ]
     public_configs = [ "//third_party/protobuf:using_proto" ]
+    public_deps = [ ":${action_name}" ]
 
     if (generate_cc || generate_with_plugin) {
       # If using built-in cc generator, the resulting headers reference headers
@@ -369,19 +371,11 @@ template("proto_library") {
       if (generate_cc) {
         if (defined(invoker.use_protobuf_full) &&
             invoker.use_protobuf_full == true) {
-          public_deps = [ "//third_party/protobuf:protobuf_full" ]
+          public_deps += [ "//third_party/protobuf:protobuf_full" ]
         } else {
-          public_deps = [ "//third_party/protobuf:protobuf_lite" ]
+          public_deps += [ "//third_party/protobuf:protobuf_lite" ]
         }
       }
-    }
-
-    deps = [ ":$action_name" ]
-
-    # This will link any libraries in the deps (the use of invoker.deps in the
-    # action won't link it).
-    if (defined(invoker.deps)) {
-      deps += invoker.deps
     }
   }
 }
