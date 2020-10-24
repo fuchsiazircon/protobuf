@@ -25,6 +25,9 @@
 #   generate_cc (optional, default true)
 #       Generate C++ protobuf stubs.
 #
+#   generate_descriptor_set (optional, default false)
+#       Generate a descriptor set file.
+#
 #   generate_go (optional, default false)
 #       Generate Go protobuf stubs.
 #
@@ -111,6 +114,12 @@ template("proto_library") {
     generate_python = true
   }
 
+  if (defined(invoker.generate_descriptor_set)) {
+    generate_descriptor_set = invoker.generate_descriptor_set
+  } else {
+    generate_descriptor_set = false
+  }
+
   if (defined(invoker.generate_go)) {
     generate_go = invoker.generate_go
   } else {
@@ -187,6 +196,12 @@ template("proto_library") {
 
   protos = rebase_path(invoker.sources, proto_in_dir)
   protogens = []
+  if (generate_descriptor_set) {
+    descriptor_set_out_out = "${target_out_dir}/${target_name}.desc.pb"
+    rel_descriptor_set_out_out =
+        rebase_path(descriptor_set_out_out, root_build_dir)
+    protogens += [ descriptor_set_out_out ]
+  }
 
   # List output files.
   foreach(proto, protos) {
@@ -265,6 +280,13 @@ template("proto_library") {
       args += [
         "--py-out-dir",
         rel_py_out_dir,
+      ]
+    }
+
+    if (generate_descriptor_set) {
+      args += [
+        "--descriptor-set-out",
+        rel_descriptor_set_out_out,
       ]
     }
 

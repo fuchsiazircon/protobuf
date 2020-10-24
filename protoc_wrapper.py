@@ -90,6 +90,9 @@ def main(argv):
   parser.add_argument("--import-dir", action="append", default=[],
                       help="Extra import directory for protos, can be repeated."
   )
+  parser.add_argument("--descriptor-set-out",
+                      help="Passed through to protoc as --descriptor_set_out")
+
   parser.add_argument("protos", nargs="+",
                       help="Input protobuf definition file(s).")
 
@@ -101,6 +104,9 @@ def main(argv):
   protos = options.protos
   headers = []
   VerifyProtoNames(protos)
+
+  if options.descriptor_set_out:
+    protoc_cmd += ["--descriptor_set_out", options.descriptor_set_out]
 
   if options.py_out_dir:
     protoc_cmd += ["--python_out", options.py_out_dir]
