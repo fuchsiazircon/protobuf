@@ -18,6 +18,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "93da981e_2cd8262c",
+        "filename": "proto_library.gni",
+        "patchSetId": 1
+      },
+      "lineNbr": 237,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2020-11-02T18:42:42Z",
+      "side": 1,
+      "message": "It is required in cases where visibility is set by the invoker. the visibility list needs to be cleared before it can be overwritten. See: https://gn.googlesource.com/gn/+/master/docs/reference.md#lists",
+      "parentUuid": "6daf851f_6fd2042a",
+      "revId": "6904249b2ae196ad68e1446a57997f5b17592a1b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "13176bfb_011618c8",
@@ -31,6 +49,24 @@
       "writtenOn": "2020-11-02T18:40:43Z",
       "side": 1,
       "message": "I think this is a no-op.",
+      "revId": "6904249b2ae196ad68e1446a57997f5b17592a1b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3847c0c2_1bb8a9c0",
+        "filename": "proto_library.gni",
+        "patchSetId": 1
+      },
+      "lineNbr": 378,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2020-11-02T18:42:42Z",
+      "side": 1,
+      "message": "See above.",
+      "parentUuid": "13176bfb_011618c8",
       "revId": "6904249b2ae196ad68e1446a57997f5b17592a1b",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
