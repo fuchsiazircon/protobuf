@@ -96,6 +96,8 @@ template("proto_library") {
   assert(defined(invoker.sources), "Need sources for proto_library")
   proto_sources = invoker.sources
 
+  forward_variables_from(invoker, ["visibility"])
+
   # Don't apply OS-specific sources filtering to the assignments later on.
   # Platform files should have gotten filtered out in the sources assignment
   # when this template was invoked. If they weren't, it was on purpose and
@@ -232,6 +234,7 @@ template("proto_library") {
 
   # Generate protobuf stubs.
   action(action_name) {
+    visibility = []
     visibility = [ ":*" ]
     script = "//third_party/protobuf/protoc_wrapper.py"
     sources = proto_sources
@@ -371,8 +374,9 @@ template("proto_library") {
                                "defines",
                                "deps",
                                "testonly",
-                               "visibility",
                              ])
+      visibility = []
+      visibility = [ ":*" ]
       output_name = target_name
       sources = []
       foreach(source, get_target_outputs(":${action_name}")) {
