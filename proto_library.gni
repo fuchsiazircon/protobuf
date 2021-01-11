@@ -96,7 +96,7 @@ template("proto_library") {
   assert(defined(invoker.sources), "Need sources for proto_library")
   proto_sources = invoker.sources
 
-  forward_variables_from(invoker, ["visibility"])
+  forward_variables_from(invoker, [ "visibility" ])
 
   # Don't apply OS-specific sources filtering to the assignments later on.
   # Platform files should have gotten filtered out in the sources assignment
@@ -236,6 +236,7 @@ template("proto_library") {
   action(action_name) {
     visibility = []
     visibility = [ ":*" ]
+    hermetic_deps = false
     script = "//third_party/protobuf/protoc_wrapper.py"
     sources = proto_sources
     outputs = get_path_info(protogens, "abspath")
