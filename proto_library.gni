@@ -65,9 +65,13 @@
 #   deps (optional)
 #       Additional dependencies.
 #
-#   use_protobuf_full (optional)
+#   use_protobuf_full (optional, default false)
 #       If adding protobuf library would be required, adds protobuf_full to deps
 #       instead of protobuf_lite.
+#
+#   import_protobuf_full (optional, default false)
+#       Allows .proto files to import .proto files from protobuf_full, without
+#       adding a dependency on all the C++ code in that library.
 #
 #   import_dirs (optional)
 #       A list of extra import directories to be passed to protoc compiler. The
@@ -326,7 +330,9 @@ template("proto_library") {
       }
     }
 
-    if (defined(invoker.use_protobuf_full)) {
+    if ((defined(invoker.use_protobuf_full) && invoker.use_protobuf_full) ||
+        (defined(invoker.import_protobuf_full) &&
+         invoker.import_protobuf_full)) {
       args += [ "--import-dir=" +
                 rebase_path("//third_party/protobuf/src", root_build_dir) ]
     }
