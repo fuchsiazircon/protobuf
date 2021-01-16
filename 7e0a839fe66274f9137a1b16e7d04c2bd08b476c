@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "60105dec_95c7d518",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 19891
+      },
+      "writtenOn": "2021-01-16T02:20:08Z",
+      "side": 1,
+      "message": "If this doesn\u0027t make sense, please see \nhttps://docs.google.com/document/d/1FY1T3FJr9z8HM0XjSixZfUsjogN12nxYYeq7ES3_y5E/edit# for details.\nIn particular we need to move the existing protobuf repo into a sub-directory of the new GN-only repo.",
+      "revId": "7e0a839fe66274f9137a1b16e7d04c2bd08b476c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
