@@ -16,6 +16,24 @@
       "message": "I\u0027m not familiar at all with protobuf to be of meaningful help here. Would it make sense to find someone who\u0027s a dependent on protobuf to own here?",
       "revId": "598bac3f133b1f1caf088ad7276efcb7ca22fc9f",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "94751605_22a74dd5",
+        "filename": "OWNERS",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 48504
+      },
+      "writtenOn": "2021-06-15T19:23:46Z",
+      "side": 1,
+      "message": "Certainly. I\u0027ll take it from here. For more background on the effort see: http://go/fuchsia-third-party-owners-faq",
+      "parentUuid": "ba01b9e6_ac7e17bd",
+      "revId": "598bac3f133b1f1caf088ad7276efcb7ca22fc9f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
