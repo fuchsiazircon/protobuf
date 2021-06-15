@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ba01b9e6_ac7e17bd",
+        "filename": "OWNERS",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 32184
+      },
+      "writtenOn": "2021-06-15T16:32:37Z",
+      "side": 1,
+      "message": "I\u0027m not familiar at all with protobuf to be of meaningful help here. Would it make sense to find someone who\u0027s a dependent on protobuf to own here?",
+      "revId": "598bac3f133b1f1caf088ad7276efcb7ca22fc9f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
