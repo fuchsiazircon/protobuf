@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ab9c17c1_f8c331e0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 24521
+      },
+      "writtenOn": "2021-06-16T19:22:09Z",
+      "side": 1,
+      "message": "Hey Cameron,\nWe\u0027re looking to add OWNERS to all the third party libs. Cobalt uses protobuf a lot, so I figured we\u0027d ask you who you think the owners should be.\nPlease help us out, we could really use a hand. :)",
+      "revId": "3161450b942e64d116ac23ae68c67748c7db3d81",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
