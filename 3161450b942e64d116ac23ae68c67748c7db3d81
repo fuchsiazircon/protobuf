@@ -50,6 +50,24 @@
       "message": "Zach, any opinions on owners?",
       "revId": "3161450b942e64d116ac23ae68c67748c7db3d81",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fb80ee1a_c9534ca1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-06-21T18:34:33Z",
+      "side": 1,
+      "message": "I agree that cobalt does use protobuf quite a lot. If there aren\u0027t any other major users of protobuf in Fuchsia, we could just copy the existing Cobalt OWNERS file: https://fuchsia.googlesource.com/cobalt/+/refs/heads/main/OWNERS",
+      "parentUuid": "ae6bc341_2eee2fe0",
+      "revId": "3161450b942e64d116ac23ae68c67748c7db3d81",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
